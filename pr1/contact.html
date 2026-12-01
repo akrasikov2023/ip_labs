@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Контакти | Global Adventures Blog</title>
+    <link rel="icon" href="favicon.ico" type="image/x-icon">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Напишіть мені <span role="img" aria-label="конверт">✉️</span></h1>
+        <p>Маєте питання про маршрут, пораду для наступної подорожі чи власну історію? Пишіть — відповідаю на кожен лист.</p>
+    </header>
+    <nav>
+        <ul>
+            <li><a href="index.html">Головна</a></li>
+            <li><a href="krakow.html">Краків</a></li>
+            <li><a href="buenos-aires.html">Буенос-Айрес</a></li>
+            <li><a href="edinburgh.html">Единбург</a></li>
+            <li><a href="gallery.html">Галерея</a></li>
+            <li><a href="contact.html">Контакти</a></li>
+            <li><a href="subscribe.html">Підписка</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section>
+            <h2>Форма зворотного зв’язку</h2>
+            <form action="#" method="post">
+                <label for="name">Ваше ім’я:</label>
+                <input type="text" id="name" name="name" placeholder="Наприклад, Ольга" required>
+
+                <label for="email">Електронна пошта:</label>
+                <input type="email" id="email" name="email" placeholder="you@example.com" required>
+
+                <label for="subject">Тема листа:</label>
+                <input type="text" id="subject" name="subject" placeholder="Про що хочете поговорити?" required>
+
+                <label for="message">Текст повідомлення:</label>
+                <textarea id="message" name="message" rows="6" placeholder="Напишіть тут..." required></textarea>
+
+                <button type="submit">Надіслати</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <nav aria-label="Корисні посилання">
+            <ul>
+                <li><a href="#">Про нас</a></li>
+                <li><a href="#">Політика конфіденційності</a></li>
+                <li><a href="#">Умови використання</a></li>
+            </ul>
+        </nav>
+        <div class="social-media">
+            <a href="#" title="Faceblock"><img src="img/facebook.svg" alt="Faceblock" width="32" height="32"></a>
+            <a href="#" title="Tweety"><img src="img/twitter.svg" alt="Tweety" width="32" height="32"></a>
+            <a href="#" title="Instadrama"><img src="img/instagram.svg" alt="Instadrama" width="32" height="32"></a>
+        </div>
+        <div class="contact-info">
+            <p>Email: <a href="mailto:andrii.krasikov.blog@example.com">andrii.krasikov.blog@example.com</a> · <a href="contact.html">Сторінка контактів</a></p>
+        </div>
+        <p>&copy; 2035 Krasikov Adventures Blog. Усі права захищено.</p>
+    </footer>
+</body>
+</html>

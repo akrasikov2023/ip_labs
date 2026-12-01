@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="250" height="250" viewBox="0 0 250 250" role="img" aria-label="Гірський краєвид з ялинами">
+    <rect width="250" height="250" fill="#e8dcc0"/>
+    <circle cx="190" cy="55" r="20" fill="#f4c95d"/>
+    <polygon points="0,200 70,90 120,160 160,110 250,200" fill="#6b7f73"/>
+    <polygon points="70,90 85,115 70,110 58,118" fill="#fff"/>
+    <rect y="200" width="250" height="50" fill="#2f5d46"/>
+    <g fill="#1d3b2c"><polygon points="40,210 55,160 70,210"/><polygon points="80,215 98,155 116,215"/><polygon points="190,210 205,165 220,210"/></g>
+</svg>

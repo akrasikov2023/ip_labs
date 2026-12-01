@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 200" width="300" height="200" role="img" aria-label="Льодовик Антарктиди">
+  <rect width="300" height="200" fill="#caf0f8"/>
+  <rect y="150" width="300" height="50" fill="#0077b6"/>
+  <polygon points="20,150 90,60 140,110 190,45 270,150" fill="#ffffff" stroke="#90e0ef" stroke-width="3"/>
+  <polygon points="190,45 215,80 175,85" fill="#e0f4ff"/>
+  <circle cx="240" cy="35" r="14" fill="#fff" opacity=".8"/>
+</svg>

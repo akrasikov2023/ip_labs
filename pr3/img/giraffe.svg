@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 200" width="300" height="200" role="img" aria-label="Жирафа">
+  <rect width="300" height="200" fill="#fdf0d5"/>
+  <rect y="165" width="300" height="35" fill="#9bc17a"/>
+  <rect x="130" y="40" width="22" height="120" fill="#e9a93b"/>
+  <ellipse cx="150" cy="140" rx="55" ry="28" fill="#e9a93b"/>
+  <ellipse cx="164" cy="32" rx="26" ry="15" fill="#e9a93b"/>
+  <rect x="104" y="150" width="9" height="30" fill="#e9a93b"/><rect x="188" y="150" width="9" height="30" fill="#e9a93b"/>
+  <g fill="#8a4b14"><circle cx="150" cy="135" r="7"/><circle cx="172" cy="148" r="6"/><circle cx="130" cy="150" r="6"/><circle cx="141" cy="90" r="5"/><circle cx="141" cy="62" r="5"/><circle cx="169" cy="28" r="3"/><rect x="156" y="12" width="4" height="12"/><rect x="170" y="12" width="4" height="12"/></g>
+</svg>

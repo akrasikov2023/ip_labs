@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Підписка | Global Adventures Blog</title>
+    <link rel="icon" href="favicon.ico" type="image/x-icon">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Новини блогу <span role="img" aria-label="поштова скринька">📬</span></h1>
+        <p>Хочете дізнаватися про нові міста першими? Залиште адресу, і я надсилатиму лише найцікавіше.</p>
+    </header>
+    <nav>
+        <ul>
+            <li><a href="index.html">Головна</a></li>
+            <li><a href="krakow.html">Краків</a></li>
+            <li><a href="buenos-aires.html">Буенос-Айрес</a></li>
+            <li><a href="edinburgh.html">Единбург</a></li>
+            <li><a href="gallery.html">Галерея</a></li>
+            <li><a href="contact.html">Контакти</a></li>
+            <li><a href="subscribe.html">Підписка</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section>
+            <h2>Підписатися на розсилку</h2>
+            <form action="#" method="post">
+                <label for="subscribe-email">Ваш email:</label>
+                <input type="email" id="subscribe-email" name="email" placeholder="you@example.com" required>
+
+                <p>
+                    <input type="checkbox" id="consent" name="consent" required>
+                    <label for="consent" class="inline-label">Погоджуюся отримувати листи від блогу</label>
+                </p>
+
+                <button type="submit">Підписатися</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <nav aria-label="Корисні посилання">
+            <ul>
+                <li><a href="#">Про нас</a></li>
+                <li><a href="#">Політика конфіденційності</a></li>
+                <li><a href="#">Умови використання</a></li>
+            </ul>
+        </nav>
+        <div class="social-media">
+            <a href="#" title="Faceblock"><img src="img/facebook.svg" alt="Faceblock" width="32" height="32"></a>
+            <a href="#" title="Tweety"><img src="img/twitter.svg" alt="Tweety" width="32" height="32"></a>
+            <a href="#" title="Instadrama"><img src="img/instagram.svg" alt="Instadrama" width="32" height="32"></a>
+        </div>
+        <div class="contact-info">
+            <p>Email: <a href="mailto:andrii.krasikov.blog@example.com">andrii.krasikov.blog@example.com</a> · <a href="contact.html">Сторінка контактів</a></p>
+        </div>
+        <p>&copy; 2035 Krasikov Adventures Blog. Усі права захищено.</p>
+    </footer>
+</body>
+</html>

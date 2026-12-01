@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>World Trivia — ігри зі знаннями про світ</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <a href="#main" class="to-content">До основного вмісту</a>
+
+    <header>
+        <nav aria-label="Головне меню">
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#trivia">Trivia</a></li>
+                <li><a href="#categories">Categories</a></li>
+                <li><a href="#scores">Scores</a></li>
+                <li><a href="#subscribe">Subscribe</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="main">
+        <!-- ===== Home ===== -->
+        <section id="home">
+            <h1>Вітаємо у World Trivia!</h1>
+            <p>
+                World Trivia — онлайн-вікторина для допитливих. Тут можна перевірити, що ви знаєте про
+                тварин, гори, хімію, міфи та пам’ятки, порівняти свій результат з іншими гравцями
+                та дізнатися кілька несподіваних фактів щодня.
+            </p>
+        </section>
+
+        <!-- ===== Trivia ===== -->
+        <section id="trivia">
+            <h2>Trivia: чи знали ви, що...</h2>
+
+            <article class="quiz-fact">
+                <img src="img/giraffe.svg" alt="Жирафа з довгою шиєю на тлі савани">
+                <div>
+                    <h3>Скільки шийних хребців у жирафи?</h3>
+                    <p>Рівно сім — так само, як і в людини. Просто кожен її хребець
+                       може сягати понад 25 сантиметрів завдовжки.</p>
+                </div>
+            </article>
+
+            <article class="quiz-fact">
+                <img src="img/honey.svg" alt="Скляна банка з медом">
+                <div>
+                    <h3>Мед, що не псується</h3>
+                    <p>В єгипетських гробницях знайшли мед віком понад три тисячі років,
+                       який і досі придатний до вживання.</p>
+                </div>
+            </article>
+
+            <article class="quiz-fact">
+                <img src="img/antarctica.svg" alt="Крижана гора на тлі холодного моря">
+                <div>
+                    <h3>Найсухіший континент</h3>
+                    <p>Антарктида — це найбільша пустеля Землі: у деяких її долинах
+                       дощів і снігопадів не було мільйони років.</p>
+                </div>
+            </article>
+
+            <article class="quiz-fact">
+                <img src="img/everest.svg" alt="Засніжена вершина гори Еверест">
+                <div>
+                    <h3>Скільки зростає Еверест?</h3>
+                    <p>Через рух літосферних плит найвища гора світу щороку стає вищою
+                       приблизно на чотири міліметри.</p>
+                </div>
+            </article>
+        </section>
+
+        <!-- ===== Categories ===== -->
+        <section id="categories">
+            <h2>Categories</h2>
+            <ul class="theme-chips">
+                <li><a href="#">Архітектура</a></li>
+                <li><a href="#">Хімія</a></li>
+                <li><a href="#">Міфологія</a></li>
+                <li><a href="#">Транспорт</a></li>
+                <li><a href="#">Ботаніка</a></li>
+            </ul>
+        </section>
+
+        <!-- ===== Scores ===== -->
+        <section id="scores">
+            <h2>Scores</h2>
+            <div class="ranking-box">
+                <table>
+                    <caption class="visually-hidden">Таблиця найкращих результатів гравців</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Rank</th>
+                            <th scope="col">Name</th>
+                            <th scope="col">Score</th>
+                            <th scope="col">Country</th>
+                            <th scope="col">Category</th>
+                            <th scope="col">Date</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>1</td><td>Тарас</td><td>990</td><td>Україна</td><td>Архітектура</td><td>2026-11-24</td></tr>
+                        <tr><td>2</td><td>Ingrid</td><td>960</td><td>Норвегія</td><td>Хімія</td><td>2026-11-23</td></tr>
+                        <tr><td>3</td><td>Diego</td><td>925</td><td>Аргентина</td><td>Міфологія</td><td>2026-11-21</td></tr>
+                        <tr><td>4</td><td>Priya</td><td>890</td><td>Індія</td><td>Ботаніка</td><td>2026-11-20</td></tr>
+                        <tr><td>5</td><td>Jan</td><td>860</td><td>Польща</td><td>Транспорт</td><td>2026-11-18</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- ===== Subscribe ===== -->
+        <section id="subscribe">
+            <h2>Subscribe</h2>
+            <p>Щоранку — нова загадка просто у вашій поштовій скриньці!</p>
+            <button type="button" class="daily-btn" aria-label="Підписатися на розсилку Puzzle of the Day">
+                Puzzle of the Day — підписатися
+            </button>
+        </section>
+
+        <!-- ===== Contact ===== -->
+        <section id="contact">
+            <h2>Contact</h2>
+            <p>Є ідея для нового питання чи категорії? Пишіть — ми читаємо все.</p>
+            <form action="#" method="post" class="write-us">
+                <label for="name">Ім’я</label>
+                <input type="text" id="name" name="name" placeholder="Як до вас звертатися" required>
+
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" placeholder="you@example.com" required>
+
+                <label for="message">Повідомлення</label>
+                <textarea id="message" name="message" rows="5" placeholder="Ваше повідомлення" required></textarea>
+
+                <button type="submit">Надіслати</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 World Trivia. Андрій Красіков, ТК-41.</p>
+        <p><a href="../index.html">До переліку робіт</a></p>
+    </footer>
+</body>
+</html>

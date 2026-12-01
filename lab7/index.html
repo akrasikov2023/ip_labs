@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lab7 — Слобожанський інженерний університет</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- Варіант 3: header#featured_container (flex) -->
+<header id="featured_container">
+    <!-- Верхня смуга: логотип, меню, мова -->
+    <div class="bar">
+        <a href="#" class="emblem">
+            <span class="emblem-sign">СІУ</span>
+            <span class="emblem-name">Слобожанський<br>інженерний університет</span>
+        </a>
+
+        <input type="checkbox" id="nav-switch" class="nav-switch">
+        <label for="nav-switch" class="hamburger" aria-label="Відкрити меню">
+            <span></span><span></span><span></span>
+        </label>
+
+        <nav class="site-menu">
+            <ul>
+                <li><a href="#">Про університет</a></li>
+                <li><a href="#">Вступна кампанія</a></li>
+                <li><a href="#">Факультети</a></li>
+                <li><a href="#">Дослідження</a></li>
+                <li><a href="#news">Новини</a></li>
+                <li><a href="#">Контакти</a></li>
+            </ul>
+        </nav>
+
+        <div class="langs">
+            <a href="#" class="current">UA</a>
+            <a href="#">EN</a>
+        </div>
+    </div>
+
+    <!-- Блок «Головне» — картки з накладеним заголовком -->
+    <div class="spotlight">
+            <article class="spot">
+                <a href="#" class="spot-link">
+                    <img src="img/featured1.svg" width="720" height="360" alt="Головний корпус університету">
+                    <div class="spot-shade"></div>
+                    <h2 class="spot-title">Новий навчальний корпус прийняв перших студентів</h2>
+                </a>
+            </article>
+            <article class="spot">
+                <a href="#" class="spot-link">
+                    <img src="img/featured2.svg" width="720" height="360" alt="Лабораторія інженерної механіки">
+                    <div class="spot-shade"></div>
+                    <h2 class="spot-title">Лабораторії інженерної механіки отримали сучасне обладнання</h2>
+                </a>
+            </article>
+            <article class="spot">
+                <a href="#" class="spot-link">
+                    <img src="img/featured3.svg" width="720" height="360" alt="Кампус університету">
+                    <div class="spot-shade"></div>
+                    <h2 class="spot-title">Кампус став доступнішим: оновлено пандуси та навігацію</h2>
+                </a>
+            </article>
+            <article class="spot">
+                <a href="#" class="spot-link">
+                    <img src="img/featured4.svg" width="720" height="360" alt="Читальна зала бібліотеки">
+                    <div class="spot-shade"></div>
+                    <h2 class="spot-title">Бібліотека працює до пізнього вечора під час сесії</h2>
+                </a>
+            </article>
+    </div>
+</header>
+
+<!-- div.main-container: «Новини університету» (grid) -->
+<main>
+    <div class="main-container">
+        <section id="news" class="news">
+            <div class="news-top">
+                <h2>Новини університету</h2>
+                <a href="#" class="news-more">Архів новин &rarr;</a>
+            </div>
+
+            <div class="news-grid">
+                <article class="story story--lead">
+                    <a href="#">
+                        <div class="story-pic"><img src="img/news1.svg" alt="Ілюстрація до новини: Університет"></div>
+                        <div class="story-body">
+                            <span class="story-tag">Університет</span>
+                            <h3 class="story-title">Слобожанський інженерний університет увійшов до рейтингу найкращих технічних закладів</h3>
+                            <time class="story-date" datetime="2026-11-24">24 листопада 2026</time>
+                        </div>
+                    </a>
+                </article>
+                <article class="story">
+                    <a href="#">
+                        <div class="story-pic"><img src="img/news2.svg" alt="Ілюстрація до новини: Наука"></div>
+                        <div class="story-body">
+                            <span class="story-tag">Наука</span>
+                            <h3 class="story-title">Дослідники створили прототип сонячної установки для малих фермерських господарств</h3>
+                            <time class="story-date" datetime="2026-11-22">22 листопада 2026</time>
+                        </div>
+                    </a>
+                </article>
+                <article class="story">
+                    <a href="#">
+                        <div class="story-pic"><img src="img/news3.svg" alt="Ілюстрація до новини: Студентам"></div>
+                        <div class="story-body">
+                            <span class="story-tag">Студентам</span>
+                            <h3 class="story-title">Відкрито реєстрацію на літню школу з робототехніки</h3>
+                            <time class="story-date" datetime="2026-11-20">20 листопада 2026</time>
+                        </div>
+                    </a>
+                </article>
+                <article class="story">
+                    <a href="#">
+                        <div class="story-pic"><img src="img/news4.svg" alt="Ілюстрація до новини: Міжнародне"></div>
+                        <div class="story-body">
+                            <span class="story-tag">Міжнародне</span>
+                            <h3 class="story-title">Підписано угоду про подвійні дипломи з університетом у Чехії</h3>
+                            <time class="story-date" datetime="2026-11-18">18 листопада 2026</time>
+                        </div>
+                    </a>
+                </article>
+                <article class="story">
+                    <a href="#">
+                        <div class="story-pic"><img src="img/news5.svg" alt="Ілюстрація до новини: Події"></div>
+                        <div class="story-body">
+                            <span class="story-tag">Події</span>
+                            <h3 class="story-title">День кар’єри: понад тридцять роботодавців зустрілися зі студентами</h3>
+                            <time class="story-date" datetime="2026-11-16">16 листопада 2026</time>
+                        </div>
+                    </a>
+                </article>
+                <article class="story">
+                    <a href="#">
+                        <div class="story-pic"><img src="img/news6.svg" alt="Ілюстрація до новини: Спорт"></div>
+                        <div class="story-body">
+                            <span class="story-tag">Спорт</span>
+                            <h3 class="story-title">Збірна університету здобула золото на змаганнях зі студентського футзалу</h3>
+                            <time class="story-date" datetime="2026-11-14">14 листопада 2026</time>
+                        </div>
+                    </a>
+                </article>
+                <article class="story">
+                    <a href="#">
+                        <div class="story-pic"><img src="img/news7.svg" alt="Ілюстрація до новини: Культура"></div>
+                        <div class="story-body">
+                            <span class="story-tag">Культура</span>
+                            <h3 class="story-title">У фойє головного корпусу відкрилася фотовиставка «Харків очима студентів»</h3>
+                            <time class="story-date" datetime="2026-11-12">12 листопада 2026</time>
+                        </div>
+                    </a>
+                </article>
+            </div>
+        </section>
+    </div>
+</main>
+
+<footer class="page-foot">
+    <p>&copy; 2026 Красіков Андрій, ТК-41. Лабораторна робота №7. <a href="../index.html">До переліку робіт</a></p>
+</footer>
+
+</body>
+</html>

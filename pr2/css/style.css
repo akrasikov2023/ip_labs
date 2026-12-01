@@ -1,0 +1,498 @@
+/* ПР2 · макет Pets з Landing Page UI Kit (Figma)
+   Автор: Красіков Андрій, ТК-41.
+   Десктоп 1280px і мобільна версія 360px; кольори, шрифти й відступи — з панелі Inspect. */
+
+/* ---------- Базове скидання ---------- */
+*,
+*::before,
+*::after {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ---------- Кольорові змінні (Color styles) ---------- */
+:root {
+    --ink: #2d2d2d;
+    --azure: #3366ff;
+    --sun: #f8d57e;
+    --bg-intro: #f7f5fd;
+    --bg-reel: #f2faf8;
+    --bg-perk: #f7f7f7;
+    --bg-pic: #e6e6e6;
+    --bg-reviews: #e5f4f2;
+    --bg-callout: #fcfaf5;
+    --round: 10px;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    font-size: 18px;
+    line-height: 32px;
+    color: var(--ink);
+    background: #fff;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+ul {
+    list-style: none;
+}
+
+/* ---------- Текст ---------- */
+.display {                    /* Headline 80px - SemiBold, 80/90 */
+    font-size: 80px;
+    line-height: 90px;
+    font-weight: 600;
+    text-align: center;
+}
+
+.subline {
+    text-align: center;
+    opacity: .5;
+}
+
+.subline--tight {
+    max-width: 385px;
+}
+
+/* ---------- Кнопки ---------- */
+.btn {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    border: none;
+    border-radius: var(--round);
+    font-family: inherit;
+    font-size: 18px;
+    line-height: 32px;
+    cursor: pointer;
+    transition: filter .2s ease, transform .2s ease;
+}
+
+.btn:hover {
+    filter: brightness(.92);
+    transform: translateY(-2px);
+}
+
+.btn--sun {              /* 203 x 64 */
+    width: 203px;
+    height: 64px;
+    background: var(--sun);
+    color: var(--ink);
+}
+
+.btn--compact {
+    font-size: 16px;
+    line-height: 24px;
+}
+
+.btn--azure {                /* 153 x 54 */
+    height: 54px;
+    padding: 0 50px;
+    background: var(--azure);
+    color: #fff;
+}
+
+/* ==================== Шапка ==================== */
+.masthead__wrap {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1280px;
+    height: 100px;
+    margin: 0 auto;
+    padding: 0 100px;
+}
+
+.masthead__menu {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.masthead__item:hover {
+    color: var(--azure);
+}
+
+/* ==================== Головний екран ==================== */
+.intro {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 600px;
+    padding: 40px 20px;
+    background: var(--bg-intro);
+}
+
+.intro__wrap {                 /* Auto layout: vertical, center */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+    max-width: 769px;
+}
+
+.intro__wrap .subline {
+    max-width: 466px;
+}
+
+.intro__wrap .btn {
+    margin-top: 10px;          /* 30 + 10 = 40 між текстом і кнопкою */
+}
+
+/* ==================== Відео ==================== */
+.showreel {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 600px;
+    padding: 70px 20px;
+    background: var(--bg-reel);
+}
+
+.showreel__box {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 765px;
+    max-width: 100%;
+    height: 460px;
+    border-radius: var(--round);
+    overflow: hidden;
+}
+
+.showreel__box::after {         /* Linear gradient #2d2d2d 90% -> 50% */
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(180deg, rgba(45, 45, 45, .9) 0%, rgba(45, 45, 45, .5) 100%);
+}
+
+.showreel__poster {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.showreel__btn-play {
+    position: relative;
+    z-index: 1;
+    margin-left: 8px;
+    transform: rotate(90deg);
+    transition: transform .2s ease;
+}
+
+.showreel__box:hover .showreel__btn-play {
+    transform: rotate(90deg) scale(1.15);
+}
+
+/* ==================== Логотипи партнерів ==================== */
+.brands {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 400px;
+    padding: 40px 20px;
+}
+
+.brands__row {              /* 2 ряди: 6 + 4 логотипи, gap 70 */
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 70px;
+    width: 935px;
+    max-width: 100%;
+}
+
+.brands-cell img {
+    width: var(--w);
+    height: var(--h);
+}
+
+.brands-cell--nestle      { --w: 133px; --h: 35px; --mw: 83px;  --mh: 22px; }
+.brands-cell--apple       { --w: 29px;  --h: 35px; --mw: 18px;  --mh: 22px; }
+.brands-cell--beco        { --w: 60px;  --h: 40px; --mw: 38px;  --mh: 25px; }
+.brands-cell--amazon      { --w: 116px; --h: 35px; --mw: 72px;  --mh: 22px; }
+.brands-cell--google      { --w: 106px; --h: 35px; --mw: 67px;  --mh: 22px; }
+.brands-cell--walmart     { --w: 140px; --h: 35px; --mw: 88px;  --mh: 22px; }
+.brands-cell--aol         { --w: 88px;  --h: 35px; --mw: 54px;  --mh: 21px; }
+.brands-cell--petco       { --w: 100px; --h: 35px; --mw: 61px;  --mh: 21px; }
+.brands-cell--housekeeping{ --w: 167px; --h: 35px; --mw: 101px; --mh: 21px; }
+.brands-cell--dhl         { --w: 198px; --h: 28px; --mw: 120px; --mh: 17px; }
+
+/* ==================== Картки переваг ==================== */
+.perks {
+    display: flex;
+    justify-content: center;
+    padding: 40px 20px;
+}
+
+.perks__tiles {              /* 2 x 2, gap 40 */
+    display: flex;
+    flex-wrap: wrap;
+    gap: 40px;
+    width: 680px;
+    max-width: 100%;
+}
+
+.perk {                        /* 320 x 304, padding 40 */
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    width: 320px;
+    max-width: 100%;
+    height: 304px;
+    padding: 40px;
+    border-radius: var(--round);
+    background: var(--bg-perk);
+}
+
+.perk__pic {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-shrink: 0;
+    width: 70px;
+    height: 70px;
+    border-radius: var(--round);
+    background: var(--bg-pic);
+}
+
+.perk__pic img {
+    flex-shrink: 0;
+    width: 65px;
+    height: 65px;
+}
+
+.perk__info {                  /* Auto layout: vertical, gap 15 */
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.perk__name {                 /* Title 18px - SemiBold */
+    font-size: 18px;
+    line-height: 32px;
+    font-weight: 600;
+}
+
+.perk__copy {
+    opacity: .5;
+}
+
+/* ==================== Відгук клієнта ==================== */
+.reviews {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 500px;
+    padding: 80px 20px;
+    background: var(--bg-reviews);
+}
+
+.reviews__wrap {             /* Auto layout: vertical, gap 40, center */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 40px;
+    width: 662px;
+    max-width: 100%;
+}
+
+.reviews__cite {             /* Auto layout: vertical, gap 20 */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+
+.reviews__copy {
+    font-weight: 600;
+    text-align: center;
+}
+
+.reviews__by {
+    opacity: .5;
+}
+
+/* ==================== Блок звернення ==================== */
+.callout {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 502px;
+    padding: 80px 20px;
+    background: var(--bg-callout);
+}
+
+.callout__wrap {                  /* Auto layout: vertical, gap 40, center */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 40px;
+    max-width: 100%;
+}
+
+.callout__copy {                   /* Auto layout: vertical, gap 30 */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+}
+
+/* ==================== Підвал ==================== */
+.sitebase {
+    display: flex;
+    justify-content: center;
+    padding: 50px 20px;
+}
+
+.sitebase__wrap {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px 40px;
+    width: 1080px;
+    max-width: 100%;
+}
+
+.sitebase__links {               /* Auto layout: horizontal, gap 30 */
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0 30px;
+    font-weight: 600;
+}
+
+.sitebase a:hover {
+    color: var(--azure);
+}
+
+.social-row {                     /* Auto layout: horizontal, gap 20 */
+    display: flex;
+    gap: 20px;
+}
+
+.social-row a {
+    transition: transform .2s ease;
+}
+
+.social-row a:hover {
+    transform: translateY(-3px);
+}
+
+/* ==================== Мобільний макет (360px) ==================== */
+@media (max-width: 767px) {
+    .masthead__wrap {
+        height: 80px;
+        padding: 0 20px;
+    }
+
+    .masthead__item {
+        display: none;
+    }
+
+    .display {
+        font-size: 50px;
+        line-height: 60px;
+    }
+
+    .intro {
+        align-items: flex-start;
+        min-height: 602px;
+        padding: 80px 20px 141px;
+    }
+
+    .intro__wrap {
+        gap: 30px;
+        width: 100%;
+    }
+
+    .intro__wrap .subline {
+        max-width: 320px;
+    }
+
+    .intro__wrap .btn {
+        margin-top: 11px;
+    }
+
+    .showreel {
+        min-height: 0;
+        padding: 40px 20px;
+    }
+
+    .showreel__box {
+        height: 220px;
+    }
+
+    /* Логотипи партнерів - 360px: ряди 4 + 3 + 3 */
+    .brands {
+        min-height: 215px;
+        padding: 42px 0 43px;
+    }
+
+    .brands__row {
+        width: 335px;
+        gap: 30px 25px;
+    }
+
+    .brands-cell img {
+        width: var(--mw);
+        height: var(--mh);
+    }
+
+    /* Картки переваг - 360px: одна колонка */
+    .perks {
+        padding: 80px 20px;
+    }
+
+    .perks__tiles {
+        flex-direction: column;
+        width: 320px;
+    }
+
+    .reviews {
+        min-height: 554px;
+        padding: 80px 40px;
+    }
+
+    .callout {
+        min-height: 511px;
+        padding: 80px 20px;
+    }
+
+    .callout__copy {
+        width: 320px;
+    }
+
+    .sitebase {
+        padding: 40px;
+    }
+
+    .sitebase__wrap {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 40px;
+        width: 180px;
+    }
+
+    .sitebase__links {
+        flex-direction: column-reverse;
+        align-items: flex-start;
+        gap: 20px;
+    }
+}
