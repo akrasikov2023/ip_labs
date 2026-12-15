@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" width="720" height="360">
+  <defs><linearGradient id="f1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b3c49"/><stop offset="1" stop-color="#3e8fa3"/></linearGradient></defs>
+  <rect width="720" height="360" fill="url(#f1)"/>
+  <circle cx="600" cy="80" r="70" fill="#fff" opacity=".14"/>
+  <g fill="#fff" opacity=".16"><rect x="60" y="150" width="140" height="210"/><rect x="220" y="100" width="180" height="260"/><rect x="420" y="170" width="120" height="190"/></g>
+  <text x="40" y="60" font-family="Georgia, serif" font-size="30" fill="#fff" opacity=".85">Головний корпус</text>
+</svg>
